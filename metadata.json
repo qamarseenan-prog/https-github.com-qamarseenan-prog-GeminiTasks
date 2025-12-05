@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Tasks",
+  "description": "A smart to-do list application powered by Gemini AI to help break down complex tasks into actionable steps.",
+  "requestFramePermissions": []
+}
